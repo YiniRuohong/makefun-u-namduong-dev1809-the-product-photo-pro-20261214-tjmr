@@ -1,0 +1,11 @@
+{
+  "name": "makefun-u-namduong-dev1809-the-product-photo-pro-20261214-tjmr",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reusable studio product-photo prompt formula, emitted as a bounty artifact by a Node 22 program.",
+  "scripts": {
+    "start": "node main.ts"
+  },
+  "license": "MIT"
+}
